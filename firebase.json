@@ -1,0 +1,55 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "skillhub-abhishekshelar208",
+          "appId": "1:57118784431:android:b9791c63d54332e36c8d5a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "skillhub-abhishekshelar208",
+          "appId": "1:57118784431:ios:7eefd93eab21f82e6c8d5a",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "skillhub-abhishekshelar208",
+          "appId": "1:57118784431:ios:7eefd93eab21f82e6c8d5a",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "skillhub-abhishekshelar208",
+          "configurations": {
+            "android": "1:57118784431:android:b9791c63d54332e36c8d5a",
+            "ios": "1:57118784431:ios:7eefd93eab21f82e6c8d5a",
+            "macos": "1:57118784431:ios:7eefd93eab21f82e6c8d5a",
+            "web": "1:57118784431:web:98a31dd64c05d4dc6c8d5a",
+            "windows": "1:57118784431:web:7e2fd9e0e2498fb46c8d5a"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

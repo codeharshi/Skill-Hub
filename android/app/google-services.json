@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "57118784431",
+    "project_id": "skillhub-abhishekshelar208",
+    "storage_bucket": "skillhub-abhishekshelar208.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57118784431:android:b9791c63d54332e36c8d5a",
+        "android_client_info": {
+          "package_name": "com.example.skillhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfF8RH7ToDYMroFUgmcd9WmtJhNGF1ZN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
